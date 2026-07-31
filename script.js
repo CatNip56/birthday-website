@@ -1,0 +1,1 @@
+document.getElementById('reveal').onclick=()=>document.getElementById('letter').classList.toggle('hidden');

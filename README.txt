@@ -1,0 +1,1 @@
+Put your photos in images/ named photo1.jpg to photo8.jpg. Open index.html or host on GitHub Pages.
